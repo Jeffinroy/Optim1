@@ -25,7 +25,7 @@ page 500 (
         name: About
         type: staticContent
         source {
-            htmlCode: <p>Universal Theme is a responsive, versatile, and customizable user interface for your APEX apps. It is designed uniquely for Oracle APEX to make it easy for developers to build beautiful, modern applications, at any scale, for any purpose, that work on any device.</p>
+            htmlCode: <p>Universal Theme is a responsiv, versatile, and customizable user interface for your APEX apps. It is designed uniquely for Oracle APEX to make it easy for developers to build beautiful, modern applications, at any scale, for any purpose, that work on any device.</p>
         }
         layout {
             sequence: 30
